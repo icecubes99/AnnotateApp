@@ -12,19 +12,19 @@ const RoleSelector: React.FC = () => {
           onClick={() => setCurrentRole('annotator1')}
           className="role-button annotator1"
         >
-          Annotator 1
+          Annotator 1 (San San)
         </button>
         <button 
           onClick={() => setCurrentRole('annotator2')}
           className="role-button annotator2"
         >
-          Annotator 2
+          Annotator 2 (Yunny)
         </button>
         <button 
           onClick={() => setCurrentRole('adjudicator')}
           className="role-button adjudicator"
         >
-          Adjudicator
+          Adjudicator (Emman)
         </button>
       </div>
     </div>

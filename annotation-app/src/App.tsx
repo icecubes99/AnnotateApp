@@ -20,7 +20,7 @@ const AppContent: React.FC = () => {
         <div className="header-bar">
           <div className="header-bar-content">
             <h1>Annotation Tool - {currentRole === 'adjudicator' ? 'Adjudicator' : currentRole}</h1>
-            <button onClick={() => setCurrentRole(null)} className="back-btn">
+            <button onClick={() => setCurrentRole(null as any)} className="back-btn">
               Change Role
             </button>
           </div>

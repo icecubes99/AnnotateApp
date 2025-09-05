@@ -293,7 +293,7 @@ const AdjudicatorInterface: React.FC = () => {
       <div className="annotations-comparison">
         <h3>Annotator Responses {hasDisagreement(currentAnnotations) && <span className="disagreement">⚠️ Disagreement</span>}</h3>
         <div className="annotators-grid">
-          {currentAnnotations.map((annotation, index) => (
+          {currentAnnotations.map((annotation) => (
             <div key={annotation.id} className="annotator-response">
               <h4>{annotation.annotator_role}</h4>
               <p><strong>Sentiment:</strong> {annotation.sentiment}</p>
